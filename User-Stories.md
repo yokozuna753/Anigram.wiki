@@ -110,5 +110,5 @@
 * As a logged in user, I can update my profile picture
 * As a logged in user, I can view my friends profile/watchlist
 
-### Delete Portfolio
+### Delete User Profile
 * As a logged in user, my account is deleted once I delete my account via navigation
