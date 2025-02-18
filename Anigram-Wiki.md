@@ -3,25 +3,26 @@ Welcome to the Anigram wiki!
 
 Feature list:
 
-1.  Portfolio
-    - user assumes a portfolio - C
-    - user views their portfolio performance - R
-    - user can add buying power to purchase stock - U
-    - user can delete their portfolio by deleting account - D
+1.  Feed
+    - user views their feed for anime posts - R
+    - user can visit a friends profile from the feed page - R
 
 2. Watch list
-   - user can create new watch list - C
+   - user can add anime to their watchlist - C
    - user can view their watchlist - R
-   - user can add more stocks to their watchlist - U
-   - user can delete stocks from their list - D
+   - user can view their friends watchlist - R
+   - user can add more anime to their watchlist (from posts of friends or the anime's main page) - U
+   - user can delete anime from their list - D
 
-3. Stock details
-  > - user can purchase a stock - C
-  > - users can read info on a stock - R
-  > - user can update shares/dollars- U
-  > - user can sell their shares - D
+
+
+3. Anime Comments
+  > - user can create a comment on the anime post - C
+  > - users can read other comments - R
+  > - user can edit their comment - U
+  > - user can delete their comment - D
 
 4. Search 
-  > - user can create a search (typing in the search bar)
- >  - user can read the stocks that come up
+  > - user can create a search for an anime (typing in the search bar)
+ >  - user can read the anime's that come up
 
