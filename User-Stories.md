@@ -97,9 +97,11 @@
 
 
 ## User Profile 
-
-### Follow a user
 * A newly registered user assumes an (empty) user profile with no anime on their page or watchlist
+
+### Follow/Unfollow a user
+* A logged in user can follow/unfollow a user
+
 
 ### Update User Profile
 * As a logged in user, by adding anime to my watchlist, a post for each gets added with comments and likes
