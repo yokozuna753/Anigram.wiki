@@ -23,6 +23,6 @@ Feature list:
   > - user can delete their comment - D
 
 4. Search 
-  > - user can create a search for an anime (typing in the search bar)
- >  - user can read the anime's that come up
+  > - user can create a search for an anime (typing in the search bar) - C
+ >  - user can read the anime's that come up - R
 
