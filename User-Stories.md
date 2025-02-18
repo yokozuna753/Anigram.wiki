@@ -58,12 +58,15 @@
 
 ## Anime Details
 ### View Anime Details
-* As a logged in user, I can view a dedicated anime information page to inform view the anime details at '/details/:animeId"
-    * While on a anime's id page:
+* As a logged in user, I can view a dedicated anime details page at '/details/:animeId"
+    * While on an anime's id page:
         * I can read a description of the anime
         * I can see key anime details
         * I can view the anime's picture
         * Upon clicking the picture, i get redirected to the anime's 'My Anime List' page
+
+
+### Comments on posts
 
 ### Creating a comment on a post
 * As a logged in user, I can add a comment to my friends post
@@ -93,34 +96,19 @@
 * As a logged in user, I can remove a watchlist from the users profile page.
 
 
+## User Profile 
 
-### Viewing Stock Details
-* As a logged in user, I can view a watchlist at '/watchlist/:watchlistid" and at "/portfolio" *********************
-* While on a page that displays watchlist:
-    * I can toggle a button that displays stocks in a list
+### Follow a user
+* A newly registered user assumes an (empty) user profile with no anime on their page or watchlist
 
-### Updating Stock Details of interest
-* As a logged in user, I can click a button that adds a stock to my watch list from a spot's detail page at '/stocks/:stockid' 
-* As a logged in user, I can click a button that removes a stock from a watch list
+### Update User Profile
+* As a logged in user, by adding anime to my watchlist, a post for each gets added with comments and likes
+* As a logged in user, removing an anime from my watchlist will update my user profile with that anime removed
 
-### Deleting A stock detail of interest
-* As a logged in user, I can delete a watchlist '/watchlist/:watchlistid' 
-
-
-## Portfolio 
-
-### Create Portfolio
-* A newly registered user assumes an (empty) portfolio on sign up authorization.
-
-### Update Portfolio
-* As a logged in user, I can add cash (purchasing power) to my portfolio at '<path>' ***************
-* As a logged in user, buying or selling a stock of interest at '/stocks/:stockid' will update my portfolio.
-
-### View Portfolio
-* As a logged in user, my portfolio value is easily visible 
-* As a logged in user, I can view my portfolio performance chart on at "/portfolio" ******************
-* As a logged in user with stock, I can view a list of my owned stocks at "/current" and "watchlist/:*" **************
+### View User Profile
+* As a logged in user, my followers/following/post amount shows
+* As a logged in user, I can update my profile picture
+* As a logged in user, I can view my friends profile/watchlist
 
 ### Delete Portfolio
-* As a logged in user, my portfolio is deleted once I delete my account via nav
-    * My account/portfolio can not be deleted if I currently own stock
+* As a logged in user, my account is deleted once I delete my account via navigation
