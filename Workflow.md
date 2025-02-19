@@ -12,5 +12,5 @@
 
 3. Work on frontend feature
 
-4. repeat
+4. repeat steps 2-4
 
