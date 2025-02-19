@@ -26,3 +26,8 @@ Feature list:
   > - user can create a search for an anime (typing in the search bar) - C
  >  - user can read the anime's that come up - R
 
+5. Follow list
+   - user can follow another user - C
+   - user can view their followers/following list - R
+   - user can unfollow another user - D
+
