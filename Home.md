@@ -4,7 +4,7 @@
 
 ## [User Stories](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
 
-## [Database Schema](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
+## [Database Schema](https://github.com/yokozuna753/Anigram/wiki/Database-Schema)
 
 ## [API Documentation](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
 
