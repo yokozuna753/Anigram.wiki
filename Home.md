@@ -1,3 +1,11 @@
-Welcome to the Anigram wiki!
+# Welcome to the Anigram wiki!
 
-[User Stories](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
+## [Feature List](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
+
+## [User Stories](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
+
+## [Database Schema](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
+
+## [API Documentation](https://github.com/yokozuna753/Anigram/wiki/User-Stories)
+
+## [Wireframes](https://github.com/yokozuna753/Anigram/wiki/Wireframes)
