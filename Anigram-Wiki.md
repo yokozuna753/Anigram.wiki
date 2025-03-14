@@ -17,14 +17,14 @@ Feature list:
 
 
 3. Anime Comments
-  > - user can create a comment on the anime post - C
-  > - users can read other comments - R
-  > - user can edit their comment - U
-  > - user can delete their comment - D
+   - user can create a comment on the anime post - C
+   - users can read other comments - R
+   - user can edit their comment - U
+   - user can delete their comment - D
 
 4. Search 
-  > - user can create a search for an anime (typing in the search bar) - C
- >  - user can read the anime's that come up - R
+   - user can create a search for an anime (typing in the search bar) - C
+   - user can read the anime's that come up - R
 
 5. Follow list
    - user can follow another user - C
